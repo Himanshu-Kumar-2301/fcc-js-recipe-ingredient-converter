@@ -1,6 +1,6 @@
 # Recipe Ingredient Converter
 
-An interactice web app for converting quantities of ingredient to selected type (cup, spoon, ounce, gram).
+An interactive JavaScript app that converts recipe ingredient quantities between different units. This project demonstrates functional programming concepts, modular JavaScript, DOM manipulation, and responsive UI design.
 
 ---
 
@@ -20,15 +20,17 @@ An interactice web app for converting quantities of ingredient to selected type 
 
 ## 📸 Screenshots
 
-![Screenshot](./assets/images/screenshot.jpeg)
+![Screenshot](./assets/images/screenshot.gif)
 
 ---
 
 ## 📚 Features
 
-- Feature 1: Brief description
-- Feature 2: Brief description
-- Feature 3: Brief description
+- **Unit conversion**: Convert ingredient quantities between units (grams ↔ ounces ↔ spoons ↔ cups, etc.).
+- **Functional programming**: Uses pure functions and immutability for conversion logic.
+- **Interactive UI**: Users can input ingredients and instantly see converted values.
+- **Responsive design**: Works seamlessly across desktop and mobile browsers.
+- **Modular JavaScript**: Clear separation of logic for readability and scalability.
 
 ---
 
@@ -63,8 +65,11 @@ root/
 
 ## 📌 Future Improvements
 
-- Add accessibility enhancements
-- Improve mobile responsiveness
-- Add more interactive features
+- Add support for more unit conversions (e.g., tablespoons, teaspoons).
+- Provide ingredient density data for accurate conversions (e.g., flour vs sugar).
+- Add accessibility enhancements (ARIA labels, keyboard navigation).
+- Improve mobile responsiveness with better layout adjustments.
 
 ## ℹ️ About
+
+This project is part of the **FreeCodeCamp JavaScript curriculum** and highlights skills in **functional programming, unit conversion, and interactive UI design**. It serves as a practical example of applying functional programming principles to real‑world recipe management.
